@@ -1,0 +1,2 @@
+Information retrieval is a field of computer science focused on searching and retrieving relevant data.
+Traditional search engines rely on inverted indexes to quickly find matching documents.

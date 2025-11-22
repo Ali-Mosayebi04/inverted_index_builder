@@ -1,0 +1,3 @@
+The inverted index is a fundamental data structure in search engines.
+It maps each term to the list of documents where it appears.
+Efficient indexing makes large-scale information retrieval possible.

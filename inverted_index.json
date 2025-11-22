@@ -1,0 +1,148 @@
+{
+  "algorithm": [
+    "doc02.txt"
+  ],
+  "appear": [
+    "doc03.txt"
+  ],
+  "bm25": [
+    "doc02.txt"
+  ],
+  "comput": [
+    "doc01.txt"
+  ],
+  "data": [
+    "doc01.txt",
+    "doc03.txt"
+  ],
+  "document": [
+    "doc01.txt",
+    "doc03.txt"
+  ],
+  "each": [
+    "doc03.txt"
+  ],
+  "effici": [
+    "doc03.txt"
+  ],
+  "engin": [
+    "doc01.txt",
+    "doc03.txt"
+  ],
+  "field": [
+    "doc01.txt"
+  ],
+  "find": [
+    "doc01.txt"
+  ],
+  "focus": [
+    "doc01.txt"
+  ],
+  "fundament": [
+    "doc03.txt"
+  ],
+  "improv": [
+    "doc02.txt"
+  ],
+  "includ": [
+    "doc02.txt"
+  ],
+  "increasingli": [
+    "doc02.txt"
+  ],
+  "index": [
+    "doc01.txt",
+    "doc03.txt"
+  ],
+  "inform": [
+    "doc01.txt",
+    "doc03.txt"
+  ],
+  "invert": [
+    "doc01.txt",
+    "doc03.txt"
+  ],
+  "languag": [
+    "doc02.txt"
+  ],
+  "larg": [
+    "doc03.txt"
+  ],
+  "learn": [
+    "doc02.txt"
+  ],
+  "list": [
+    "doc03.txt"
+  ],
+  "machin": [
+    "doc02.txt"
+  ],
+  "make": [
+    "doc03.txt"
+  ],
+  "map": [
+    "doc03.txt"
+  ],
+  "match": [
+    "doc01.txt"
+  ],
+  "model": [
+    "doc02.txt"
+  ],
+  "modern": [
+    "doc02.txt"
+  ],
+  "possibl": [
+    "doc03.txt"
+  ],
+  "qualiti": [
+    "doc02.txt"
+  ],
+  "quickli": [
+    "doc01.txt"
+  ],
+  "rank": [
+    "doc02.txt"
+  ],
+  "relev": [
+    "doc01.txt",
+    "doc02.txt"
+  ],
+  "reli": [
+    "doc01.txt"
+  ],
+  "retriev": [
+    "doc01.txt",
+    "doc02.txt",
+    "doc03.txt"
+  ],
+  "scale": [
+    "doc03.txt"
+  ],
+  "scienc": [
+    "doc01.txt"
+  ],
+  "search": [
+    "doc01.txt",
+    "doc02.txt",
+    "doc03.txt"
+  ],
+  "structur": [
+    "doc03.txt"
+  ],
+  "such": [
+    "doc02.txt"
+  ],
+  "term": [
+    "doc03.txt"
+  ],
+  "tradit": [
+    "doc01.txt"
+  ],
+  "use": [
+    "doc02.txt"
+  ],
+  "where": [
+    "doc03.txt"
+  ]
+}
